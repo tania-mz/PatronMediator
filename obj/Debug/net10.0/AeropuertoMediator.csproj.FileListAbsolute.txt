@@ -1,0 +1,14 @@
+C:\Users\zamor\Universidad\QUINTOSEMESTRE\PrograIV\PatronesDeDiseño\AeropuertoMediator\bin\Debug\net10.0\AeropuertoMediator.exe
+C:\Users\zamor\Universidad\QUINTOSEMESTRE\PrograIV\PatronesDeDiseño\AeropuertoMediator\bin\Debug\net10.0\AeropuertoMediator.deps.json
+C:\Users\zamor\Universidad\QUINTOSEMESTRE\PrograIV\PatronesDeDiseño\AeropuertoMediator\bin\Debug\net10.0\AeropuertoMediator.runtimeconfig.json
+C:\Users\zamor\Universidad\QUINTOSEMESTRE\PrograIV\PatronesDeDiseño\AeropuertoMediator\bin\Debug\net10.0\AeropuertoMediator.dll
+C:\Users\zamor\Universidad\QUINTOSEMESTRE\PrograIV\PatronesDeDiseño\AeropuertoMediator\bin\Debug\net10.0\AeropuertoMediator.pdb
+C:\Users\zamor\Universidad\QUINTOSEMESTRE\PrograIV\PatronesDeDiseño\AeropuertoMediator\obj\Debug\net10.0\AeropuertoMediator.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\zamor\Universidad\QUINTOSEMESTRE\PrograIV\PatronesDeDiseño\AeropuertoMediator\obj\Debug\net10.0\AeropuertoMediator.AssemblyInfoInputs.cache
+C:\Users\zamor\Universidad\QUINTOSEMESTRE\PrograIV\PatronesDeDiseño\AeropuertoMediator\obj\Debug\net10.0\AeropuertoMediator.AssemblyInfo.cs
+C:\Users\zamor\Universidad\QUINTOSEMESTRE\PrograIV\PatronesDeDiseño\AeropuertoMediator\obj\Debug\net10.0\AeropuertoMediator.csproj.CoreCompileInputs.cache
+C:\Users\zamor\Universidad\QUINTOSEMESTRE\PrograIV\PatronesDeDiseño\AeropuertoMediator\obj\Debug\net10.0\AeropuertoMediator.dll
+C:\Users\zamor\Universidad\QUINTOSEMESTRE\PrograIV\PatronesDeDiseño\AeropuertoMediator\obj\Debug\net10.0\refint\AeropuertoMediator.dll
+C:\Users\zamor\Universidad\QUINTOSEMESTRE\PrograIV\PatronesDeDiseño\AeropuertoMediator\obj\Debug\net10.0\AeropuertoMediator.pdb
+C:\Users\zamor\Universidad\QUINTOSEMESTRE\PrograIV\PatronesDeDiseño\AeropuertoMediator\obj\Debug\net10.0\AeropuertoMediator.genruntimeconfig.cache
+C:\Users\zamor\Universidad\QUINTOSEMESTRE\PrograIV\PatronesDeDiseño\AeropuertoMediator\obj\Debug\net10.0\ref\AeropuertoMediator.dll
